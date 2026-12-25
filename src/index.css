@@ -1,0 +1,31 @@
+@import "tailwindcss";
+body{background:linear-gradient(160deg,#FFF8F2,#F4EAF7 55%,#DCC8E8) fixed;color:#786184;font-family:Nunito,sans-serif;min-height:100vh}
+.hand{font-family:Caveat,cursive}
+.btn{background:#fff;border:2px solid #B9A5D2;border-radius:99px;padding:.5rem 1rem;font-weight:700;cursor:pointer;min-height:44px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)} .btn:disabled{opacity:.4;cursor:default}
+.on{background:#E8C4D0}
+.card{background:#FFF8F2;border-radius:1.5rem;padding:1rem;box-shadow:0 12px 30px #b9a5d240}
+.float{animation:f 4s ease-in-out infinite}@keyframes f{50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+.serif{font-family:'Playfair Display',serif}
+
+/* polish */
+@theme{--color-burgundy:#7B2D43}
+body{background-image:linear-gradient(160deg,#FFF8F2,#FBE4EC 45%,#E3EEF9)}
+fieldset{min-width:0} legend{margin-bottom:.35rem}
+.btn{line-height:1.2;box-shadow:0 2px 8px #786a8a1f} .btn:active{transform:scale(.97)}
+.btn.on{border-color:#7B2D43;color:#7B2D43}
+.btn.primary{background:#7B2D43;border-color:#7B2D43;color:#FFF8F2}
+button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #7B2D43;outline-offset:2px}
+.field{width:100%;min-height:44px;border:2px solid #DCC8E8;border-radius:1rem;background:#fff;padding:.5rem 1rem}
+.row{display:grid;grid-template-columns:7rem 1fr;align-items:center;min-height:44px}
+input[type=range],input[type=checkbox]{accent-color:#7B2D43}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center} .chips .btn{padding:.35rem .8rem}
+.frame-card{display:flex;flex-direction:column;gap:.35rem;min-width:0;padding:.5rem;text-align:center;background:#fff;border:2px solid #F4EAF7;border-radius:1.25rem;transition:transform .2s,box-shadow .2s}
+.frame-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #786a8a40}
+.frame-card.selected{border-color:#7B2D43;box-shadow:0 0 0 3px #7B2D4355}
+.thumb{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:.75rem;border:3px solid #fff;box-shadow:0 2px 8px #786a8a40;cursor:grab;transition:transform .25s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb span{position:absolute;left:4px;bottom:4px;width:1.25rem;height:1.25rem;border-radius:99px;background:#FFF8F2;font-size:.75rem;font-weight:700}
+.thumb.moved{transform:scale(1.1);border-color:#7B2D43}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
